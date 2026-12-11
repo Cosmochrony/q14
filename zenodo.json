@@ -4,5 +4,5 @@
   "main_tex": "tex/q14.tex",
   "zenodo_id": 20218409,
   "doi": "10.5281/zenodo.20218409",
-  "notes": "Version 3.4. The continuum hypotheses of Q6a (Section 3), together with the condition that the supplied transport preserve admissible configurations (Q6a, Remark 3.2), condition the admissible interpretation of the Dirac, curvature and anomaly statements, not their algebraic content on supplied smooth background data; the abstract and the introduction state the projected Dirac operator and the gauge connection accordingly, and the bibliography entry for Q6a describes version 2.7. No other change."
+  "notes": "Version 3.4. The continuum hypotheses of Q6a, located in its Section 3 (formerly cited as Section 4), together with the condition that the supplied transport preserve admissible configurations (Q6a, Remark 3.2), condition the admissible interpretation of the Dirac, curvature and anomaly statements, not their algebraic content on a smooth metric and connection taken as given; the abstract and the introduction state the projected Dirac operator and the gauge connection accordingly, the abstract names [H-Spin] and the symbol-compatible lift for the projective endomorphism, and the bibliography entry for Q6a describes version 2.7. No other change."
 }
