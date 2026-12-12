@@ -4,5 +4,5 @@
   "main_tex": "tex/q14.tex",
   "zenodo_id": 20218409,
   "doi": "10.5281/zenodo.20218409",
-  "notes": "Version 3.3.2. The bibliography entry for O22 carries its version-1.19 title, 'Projection Locking of the Saturation Depth: A Discrete Admissibility Theorem under Born-Infeld Saturation' (formerly 'Shell-Alignment from Projection Locking'). One code comment (code/epi_transfer_kernel.py) no longer calls the O21 crossing rank intrinsic. No other change."
+  "notes": "Version 3.4. The continuum hypotheses of Q6a, located in its Section 3 (formerly cited as Section 4), together with the condition that the supplied transport preserve admissible configurations (Q6a, Remark 3.2), condition the admissible interpretation of the Dirac, curvature and anomaly statements, not their algebraic content on a smooth metric and connection taken as given. The abstract states the zero-order endomorphism of the squared projected Dirac operator under [H-Spin] and for a symbol-compatible lift, and the spinorial parity lift given also the Born-Infeld datum; the introduction describes the gauge connection as supplied, its reading as admissible transport retaining the continuum hypotheses of Q6a; the spin solder is referred to as that of Hypothesis [H-Spin]; the bibliography entry for Q6a describes version 2.7. No other change."
 }
