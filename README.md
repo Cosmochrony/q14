@@ -4,7 +4,9 @@ J. Beau, Independent Researcher, France
 
 ## Status
 
-Preprint, v3.3. DOI: [10.5281/zenodo.20218409](https://doi.org/10.5281/zenodo.20218409)
+Preprint, v3.4. DOI: [10.5281/zenodo.20218409](https://doi.org/10.5281/zenodo.20218409)
+
+Version 3.4 was deposited on 2026-12-12 as [Zenodo record 25108901](https://zenodo.org/record/25108901).
 
 Version 3.3 was deposited on 2026-10-27 as [Zenodo record 23678683](https://zenodo.org/record/23678683).
 
