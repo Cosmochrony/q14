@@ -4,7 +4,7 @@ J. Beau, Independent Researcher, France
 
 ## Status
 
-Preprint, v3.4. DOI: [10.5281/zenodo.20218409](https://doi.org/10.5281/zenodo.20218409)
+Preprint, v3.5. DOI: [10.5281/zenodo.20218409](https://doi.org/10.5281/zenodo.20218409)
 
 Version 3.4 was deposited on 2026-12-12 as [Zenodo record 25108901](https://zenodo.org/record/25108901).
 
@@ -37,10 +37,11 @@ admissible fibre on a supplied Heisenberg carrier, which every result inherits.
    transformations cannot act on the same copy of the doublet. Under [H-Spin],
    $\operatorname{Sym}^2(S_L)$ is a Lorentz sector and $\wedge^2(S_L)$ carries no hypercharge. Both are missing identifications, not refutations.
 
-3. **Chirality and hypercharge (conditional)**: under [H-Spin], the projected Dirac operator
-   $\mathcal{D}_{\Pi,g,A}$ contains a canonical zero-order endomorphism $E_\Pi$, the spinorial lift of the
-   parity is unique up to a phase and reverses chirality, and, given the Born–Infeld datum and the
-   orientation-compatible branch (an input), $E_\Pi$ is left-admissible, $P_R E_\Pi P_R = 0$; a non-zero
+3. **Chirality and hypercharge (conditional)**: under [H-Spin], for a symbol-compatible lift and with a gauge
+   connection on the weak factor of [H-Weak] taken as given, the square of the projected Dirac operator
+   $\mathcal{D}_{\Pi,g,A}$ contains a canonical zero-order endomorphism $E_\Pi$; under [H-Spin] and given the
+   Born–Infeld datum, the spinorial lift of the parity is unique up to a phase and reverses chirality, and, on
+   the orientation-compatible branch (an input), $E_\Pi$ is left-admissible, $P_R E_\Pi P_R = 0$; a non-zero
    left-admissible $E_\Pi \preceq 0$ must break that parity. The
    chiral selection of the weak interaction ($V-A$) and the anomaly constraints on the hypercharge
    weights require [H-Weak] as well; left-admissibility does not select the chiral assignment. The
@@ -75,6 +76,21 @@ bash compile.sh
 # or manually:
 pdflatex -output-directory=out tex/q14.tex
 ```
+
+## Changes in version 3.5
+
+- Completed hypotheses: non-commutation of the admissible generators needs, beyond irreducibility, a fibre of
+  dimension greater than one and a conjugate pair generating the acting group (HeisenbergStructure).
+- Abstract and introduction: connection-dependent admissible readings also require that the supplied transport
+  map admissible configurations to admissible configurations, a condition that Q6a, Remark 3.2, does not
+  derive (the body already stated it).
+- Abstract: the zero-order endomorphism $E_\Pi$ is stated with the gauge connection on the weak factor of
+  [H-Weak], as in the body; the spinorial parity lift is stated under [H-Spin] and the Born–Infeld datum only,
+  as in its theorem; the metric is that of [H-Spin](i). This README's summary of the result is aligned in the
+  same way (the square of the projected Dirac operator, for a symbol-compatible lift).
+- The algebraic content on supplied smooth data and its conditional admissible reading are distinguished
+  explicitly, in agreement with Q6a, Section 3.
+- Bibliography: Q6a's gauge charges are fibre-constant functionals, hence functions of the observable state.
 
 ## Changes in version 3.3
 
